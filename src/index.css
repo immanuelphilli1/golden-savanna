@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --color-gold-50: #fffbeb;
+  --color-gold-100: #fef3c7;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #d4a012;
+  --color-gold-600: #b8860b;
+  --color-gold-700: #92690a;
+  --color-forest-700: #1a4d2e;
+  --color-forest-800: #143d24;
+  --color-forest-900: #0f2e1a;
+  --color-cream-50: #fdfcfa;
+  --color-cream-100: #f7f4ef;
+  --color-cream-200: #ebe6dc;
+  --color-ink: #1c1917;
+  --color-ink-muted: #57534e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-50 text-ink antialiased font-sans;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-gold-600;
+  }
+}
